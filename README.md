@@ -5,7 +5,7 @@ Cloud security engineer and U.S. Marine Corps veteran, currently completing an *
 This profile collects coursework and personal projects at the intersection of **cloud security, identity, and machine learning**.
 
 - Portfolio site: **https://lplp3434.github.io**
-- LinkedIn: [linkedin.com/in/pedroluna](https://www.linkedin.com/in/pedroluna) <!-- TODO(Pedro): verify this LinkedIn URL is yours -->
+- LinkedIn: [linkedin.com/in/pedroluna](https://www.linkedin.com/in/pedroluna)
 - Email: lunapedro3434@outlook.com
 
 ## Focus areas
@@ -40,9 +40,8 @@ This profile collects coursework and personal projects at the intersection of **
 | [security-attack-defense-labs](https://github.com/lplp3434/security-attack-defense-labs) | Offensive and defensive security labs, research papers (CS-5713) | In progress |
 | [cloudtrail-anomaly-detection](https://github.com/lplp3434/cloudtrail-anomaly-detection) | Machine learning for security (personal project) | Planned |
 
-## Certifications and service
+## Service
 
-- CompTIA Security+ (held through April 2024) <!-- TODO(Pedro): confirm whether to list an expired certification -->
 - U.S. Marine Corps, Security Forces / Infantry; honorably medically discharged (Oct 2013 – Apr 2014)
 
 ---
