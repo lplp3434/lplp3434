@@ -1,12 +1,18 @@
 # Hi, I'm Pedro Luna
 
-Cloud security engineer and U.S. Marine Corps veteran, currently completing an **M.S. in Artificial Intelligence** at The University of Texas at San Antonio (UTSA). Since May 2022 I have worked at **Amazon Web Services (AWS)** as a Cloud Support Engineer on the Security team, where I am a **subject-matter expert (SME) for Amazon Cognito** and a member of the escalation team. Before AWS, I helped build a security operations center (SOC) at Juern Technology and worked in technical support roles at Apple and Best Buy.
+Cloud security engineer and U.S. Marine Corps veteran, with an **M.S. in Information Technology, Cyber Security** (UTSA, May 2025) and currently completing an **M.S. in Artificial Intelligence** at The University of Texas at San Antonio (UTSA). Since May 2022 I have worked at **Amazon Web Services (AWS)** as a Cloud Support Engineer on the Security team, where I am a **subject-matter expert (SME) for Amazon Cognito** and a member of the escalation team. Before AWS, I helped build a security operations center (SOC) at Juern Technology and worked in technical support roles at Apple and Best Buy.
 
 This profile collects coursework and personal projects at the intersection of **cloud security, identity, and machine learning**.
 
 - Portfolio site: **https://lplp3434.github.io**
 - LinkedIn: [linkedin.com/in/pedroluna](https://www.linkedin.com/in/pedroluna)
 - Email: lunapedro3434@outlook.com
+
+## Featured: M.S. Information Technology, Cyber Security (UTSA, 2025)
+
+My first master's degree, with the work I produced along the way: cyber range labs (password cracking, log analysis, Snort, Nmap), vulnerability and risk assessment, security policy writing (acceptable use and BYOD policies), and cyber threat hunting papers.
+
+**[msit-cybersecurity-coursework](https://github.com/lplp3434/msit-cybersecurity-coursework)**
 
 ## Focus areas
 
@@ -35,6 +41,7 @@ This profile collects coursework and personal projects at the intersection of **
 
 | Project | Area | Status |
 |---|---|---|
+| [msit-cybersecurity-coursework](https://github.com/lplp3434/msit-cybersecurity-coursework) | M.S. Information Technology, Cyber Security: labs, policies, threat hunting papers | Completed (May 2025) |
 | [diabetic-retinopathy-deep-learning](https://github.com/lplp3434/diabetic-retinopathy-deep-learning) | Deep learning, computer vision (ISC-6733) | Group project, in progress |
 | [statistical-learning-r-labs](https://github.com/lplp3434/statistical-learning-r-labs) | Statistical learning in R (STA-6923) | In progress |
 | [security-attack-defense-labs](https://github.com/lplp3434/security-attack-defense-labs) | Offensive and defensive security labs, research papers (CS-5713) | In progress |
