@@ -26,7 +26,7 @@ My first master's degree, with the work I produced along the way: cyber range la
 |---|---|---|
 | M.S. Artificial Intelligence (Analytics) | The University of Texas at San Antonio | Expected 2027 |
 | M.S. Information Technology, Cyber Security | The University of Texas at San Antonio | May 2025 |
-| B.B.A. Cyber Security | The University of Texas at San Antonio | May 2020 |
+| B.B.A. Cybersecurity | The University of Texas at San Antonio | August 2020 |
 
 ## Skills
 
